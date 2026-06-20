@@ -1,0 +1,29 @@
+.caja-padre1{
+    
+    width:400px;
+    height:300px;
+    background-color: blue;
+}
+.elemento1{
+    position: relative;
+    top:100px;
+    border: solid;
+    width:100px;
+    height:100px;
+    display: inline-block;
+    background-color: aqua;
+}
+.elemento2{
+    border: solid;
+    display: inline-block;
+    width:100px;
+    height: 100px;
+    background-color: rgb(209, 158, 18);
+}
+.elemento3{
+    border: solid;
+    display: inline-block;
+    width:100px;
+    height:100px;
+    background-color: rgb(235, 4, 4);
+}
